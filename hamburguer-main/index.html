@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <img id="logo" src="imagens/x-pedrao1.png" alt="">
+    <br>
+
+ <label>Nome: <input type="text" id="nome"></label>
+    <br>
+    <label for="telefone_cliente">E-mail:</label>
+    <input type="text" name="e-mail_cliente" id="e-mail_cliente" placeholder="E-mail">
+    <br>
+    <label>Endereço: <input type="text" id="endereço"></label>
+    <br>
+    <label for="numero_cliente">Número:</label>
+    <input type="number" name="numero_cliente" id="numero" placeholder="+55">
+    <br>
+   <label>Lanches:
+      <select id="lanches"></select>
+    </label>
+    <br>
+    <label>Bebidas:
+      <select id="bebidas"></select>
+    </label><br><br>
+    <br>
+    <h1> ❗​INFORMAÇÕES IMPORTANTES❗​ </h1>
+    <br>
+    <p2>localização=📍​ R. Quintino Bocaiúva, 1088 - Centro, Foz do Iguaçu - PR, 85851-130 📍</p1>
+    <br>
+    <p2>Telefone=📲​(45) 3025-3978</p2>
+    <br>
+    <br>
+    <h1>⬇️​FINALIZAR PAGAMENTO⬇️​</h1>
+    <br>
+    <button type="button" onclick="gerarRelatorio()">Gerar Relatório</button>
+    </form>
+    <div id="relatorio"></div>
+    <br>
+    <button onclick="window.print()">Gerar PDF do Relatório</button>
+
+<div class="carousel-container">
+        <div class="slider">
+            <img src="x-bacon.png" alt="X-Bacon">
+            
+            <img src="x-frango.png" alt="X-Frango">
+            
+            <img src="x salada3.png" alt="X-Salada">
+            
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</body>
+
+</html>
